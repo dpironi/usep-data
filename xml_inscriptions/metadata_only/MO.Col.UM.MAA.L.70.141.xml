@@ -93,7 +93,7 @@
                </bibl>
                <bibl>
                   <ptr type="rest-of-bibl" target="#Epigraphica_67_Tuck_b"/>
-                  <biblScope unit="item"></biblScope>
+                  <biblScope unit="item">14, pp. 53-54</biblScope>
                </bibl>
             </listBibl>
          </sourceDesc>
@@ -114,6 +114,8 @@
          <change when="2021-02-04" who="Elli Mylonas">change attribute inset.inlaid to inlaid</change>
          <change when="2021-02-24" who="Elli Mylonas">Change instrumentum to instrumentum.other</change>
          <change when="2026-04-25" who="Davide Pironi">uploaded image and minor changes</change>
+         <change when="2026-12-02" who="Davide Pironi">Provided transcription and specififed pages
+            in bibliography</change>
       </revisionDesc>
    </teiHeader>
    <!--  *************************************  <facsimile>  *********************************  -->
@@ -127,13 +129,27 @@
    <text>
       <body>
          <div type="edition">
-            <ab>Transcription goes here</ab>
+            <ab>
+               <lb n="1"/>
+               <persName>
+                  <name type="praenomen" key="Quintus">
+                     <expan><abbr>Q</abbr><ex>uintus</ex></expan>
+                  </name>
+                  <name type="gentilicium" key="Fabius">
+                     <expan><abbr>Fab</abbr><ex>ius</ex></expan>
+                  </name>
+                  <name type="cognomen" key="Maximus">
+                     <expan><abbr>M</abbr><ex>aximus</ex></expan>
+                  </name>
+               </persName>
+            </ab>
          </div>
          <div type="translation">
             <p/>
          </div>
          <div type="commentary">
-            <p>Notes here, </p>
+            <p>Considering the lack of specific details such as the object's provenance, it is not
+               possible to identify the Q. Fabius Maximus named on the bullet.</p>
          </div>
          <div type="apparatus">
             <p/>
