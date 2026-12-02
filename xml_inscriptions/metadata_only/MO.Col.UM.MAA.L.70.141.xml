@@ -6,11 +6,11 @@
             <author>Davide Pironi</author>
             <respStmt>
                <resp>Translation</resp>
-               <name>Translator</name>
+               <name>Davide Pironi</name>
             </respStmt>
             <respStmt>
                <resp>Commentary</resp>
-               <name>Commenter</name>
+               <name>Davide Pironi</name>
             </respStmt>
          </titleStmt>
          <publicationStmt>
@@ -114,7 +114,7 @@
          <change when="2021-02-04" who="Elli Mylonas">change attribute inset.inlaid to inlaid</change>
          <change when="2021-02-24" who="Elli Mylonas">Change instrumentum to instrumentum.other</change>
          <change when="2026-04-25" who="Davide Pironi">uploaded image and minor changes</change>
-         <change when="2026-12-02" who="Davide Pironi">Provided transcription and specififed pages
+         <change when="2026-12-02" who="Davide Pironi">Provided transcription, translation and commentary, and specififed pages
             in bibliography</change>
       </revisionDesc>
    </teiHeader>
@@ -145,7 +145,7 @@
             </ab>
          </div>
          <div type="translation">
-            <p/>
+            <p>Quintus Fabius Maximus.</p>
          </div>
          <div type="commentary">
             <p>Considering the lack of specific details such as the object's provenance, it is not
