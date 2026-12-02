@@ -96,7 +96,7 @@
             <listBibl>
                <bibl>
                   <ptr type="rest-of-bibl" target="#MAAR_GiganteHouston"/>
-                  <biblScope unit="pp">48, no. 17</biblScope>
+                  <biblScope unit="item">17</biblScope>
                </bibl>
                <bibl>
                   <ref type="external" target="http://www.edr-edr.it/edr_programmi/res_complex_comune.php?do=book&amp;id_nr=EDR141392">EDR141392</ref>
