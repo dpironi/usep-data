@@ -3,14 +3,14 @@
       <fileDesc>
          <titleStmt>
             <title>KY.Lou.SAM.L.1929.17.731.r</title>
-            <author>Author</author>
+            <author>Davide Pironi</author>
             <respStmt>
                <resp>Translation</resp>
-               <name>Translator</name>
+               <name>Davide Pironi</name>
             </respStmt>
             <respStmt>
                <resp>Commentary</resp>
-               <name>Commenter</name>
+               <name>Davide Pironi</name>
             </respStmt>
          </titleStmt>
          <publicationStmt>
@@ -29,14 +29,14 @@
                <msContents>
                   <textLang mainLang="lat"/>
                   <msItem class="#funerary.epitaph">
-                     <p>Fragmentary epitaph</p>
+                     <p>fragment of an epitaph</p>
                   </msItem>
                </msContents>
                <physDesc>
                   <objectDesc ana="#fragment">
                      <supportDesc ana="#stone.marble">
                         <support>
-                           <p>Opisthographic marble fragment</p>
+                           <p>opisthographic marble fragment</p>
                            <dimensions type="surface" unit="cm">
                               <height/>
                               <width/>
@@ -44,13 +44,13 @@
                            </dimensions>
                         </support>
                         <condition ana="#fragment.single">
-                           <p>broken on top, left, and right edges</p>
+                           <p>right edge cut down for reuse; top and left edges broken</p>
                         </condition>
                      </supportDesc>
                      <layoutDesc>
                         <layout columns="1" writtenLines="4">
                               <!--use a <locus> to narrow down part of inscription being discussed, i.e. campus-->
-                           <p/>
+                           <p>text truncated at top, left and right</p>
                         </layout>
                      </layoutDesc>
                   </objectDesc>
@@ -63,7 +63,7 @@
                   </handDesc>
                   <decoDesc>
                      <decoNote ana="blank">
-                        <p/>
+                        <p>none</p>
                      </decoNote>
                   </decoDesc>
                </physDesc>
@@ -73,11 +73,22 @@
                   </summary>
                   <origin>
                      <!--Should contain information about origin of inscription including place and date.-->
-                     <date evidence="unspecified" notBefore="0001" notAfter="0200">c.
-                  first-second century CE</date>
+                     <date notBefore="0001" notAfter="0200" evidence="#archaeology">first-second
+                        century CE</date>
                      <placeName ref="europe.italy.rome">Italy, Rome, Porta Salaria</placeName>
                   </origin>
-                  <!--Add provenance element(s) to locations at later dates - same content as origin-->
+                  <provenance type="found" subtype="discovered">
+                     <p>Found <date notBefore="1896" notAfter="1902">1896–1902</date> in the Via Salaria necropolis, on the property of the Discalced Carmelites of Santa Teresa d'Avila.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="sold">
+                     <p>Sold by the <orgName role="seller">Carmelites</orgName> to <persName role="buyer">Riccardo Iannicelli</persName> in <date when="1911-12">December 1911</date>.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="purchased">
+                     <p>Purchased from Iannicelli by <persName role="buyer">R.C. Ballard Thruston</persName> (<date when="1911-12-06">6 December 1911</date>) and shipped to Louisville in 1912.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="given">
+                     <p>Given to the <orgName>J.B. Speed Art Museum</orgName> by R.C. Ballard Thruston and Mrs. S. Thruston Ballard in <date when="1929-07">July 1929</date>.</p>
+                  </provenance>
                </history>
             </msDesc>
             <listBibl>
@@ -105,6 +116,8 @@
          <change when="2016-01-14" who="Scott J. DiGiulio">Added missing control vocab, fixed lines/columns, added Gigante/Houston to bibl, added their letter dimensions</change>
          <change when="2020-10-20" who="Scott J. DiGiulio">Relocated letter dimensions to proper place</change>
          <change when="2021-02-23" who="Elli Mylonas">Change impressed.inscribed.carved to inscribed</change>
+         <change when="2026-12-02" who="Davide Pironi">provided transcription, translation and
+            commentary, and added metadata</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -118,13 +131,27 @@
    <text>
       <body>
          <div type="edition">
-         <!--The marked up transcription goes here, surrounded by <ab> </ab> elements-->
+            <ab>
+               <lb n="1"/><gap reason="lost" extent="unknown" unit="character"/>AN<unclear>I</unclear><gap reason="lost" extent="unknown" unit="character"/>
+               <lb n="2"/><gap reason="lost" extent="unknown" unit="character"/>filio<gap reason="lost" extent="unknown" unit="character" cert="low"/>
+               <lb n="3"/><gap reason="lost" extent="unknown" unit="character"/>
+               <persName>
+                  <name type="cognomen">Sever<gap reason="lost" extent="unknown" unit="character"/></name>
+               </persName>
+               <lb n="4"/><gap reason="lost" extent="unknown" unit="character"/>ANIO<gap reason="lost" extent="unknown" unit="character"/>
+            </ab>
          </div>
          <div type="translation">
-            <p/>
+            <p>[---] to the son [---] Sever[---] [---].</p>
          </div>
          <div type="commentary">
-            <p/>
+            <p>The other face carries KY.Lou.SAM.L.1929.17.731.v. This is the earlier of the two
+               texts, as is suggested by Gigante and Houston 2008, 64: the stone was likely cut
+               down, turned over and rotated 90° for the short text on 731.v. The text is truncated
+               at top, left and right. L. 2 preserves the dative filio, likely indicating a
+               dedication to a son. L. 3 Sever[---] is likely a cognomen (cf. I. Kajanto, The Latin
+               Cognomina, Helsinki 1965). The date rests on the archaeological context of the
+               necropolis.</p>
          </div>
          <div type="apparatus">
             <p/>

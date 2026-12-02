@@ -3,14 +3,14 @@
       <fileDesc>
          <titleStmt>
             <title>KY.Lou.SAM.L.1929.17.731.v</title>
-            <author>Author</author>
+            <author>Davide Pironi</author>
             <respStmt>
                <resp>Translation</resp>
-               <name>Translator</name>
+               <name>Davide Pironi</name>
             </respStmt>
             <respStmt>
                <resp>Commentary</resp>
-               <name>Commenter</name>
+               <name>Davide Pironi</name>
             </respStmt>
          </titleStmt>
          <publicationStmt>
@@ -29,14 +29,14 @@
                <msContents>
                   <textLang mainLang="lat"/>
                   <msItem class="#funerary.epitaph">
-                     <p>Fragmentary epitaph</p>
+                     <p>fragment of an epitaph</p>
                   </msItem>
                </msContents>
                <physDesc>
                   <objectDesc ana="#fragment">
                      <supportDesc ana="#stone.marble">
                         <support>
-                           <p>Opisthographic marble fragment</p>
+                           <p>opisthographic marble fragment</p>
                            <dimensions type="surface" unit="cm">
                               <height/>
                               <width/>
@@ -44,13 +44,13 @@
                            </dimensions>
                         </support>
                         <condition ana="#fragment.single">
-                           <p>broken on bottom and right edges</p>
+                           <p>top edge cut down for reuse; right and bottom edges broken</p>
                         </condition>
                      </supportDesc>
                      <layoutDesc>
                         <layout columns="1" writtenLines="1">
                               <!--use a <locus> to narrow down part of inscription being discussed, i.e. campus-->
-                           <p/>
+                           <p>text truncated at right</p>
                         </layout>
                      </layoutDesc>
                   </objectDesc>
@@ -63,7 +63,7 @@
                   </handDesc>
                   <decoDesc>
                      <decoNote ana="blank">
-                        <p/>
+                        <p>none</p>
                      </decoNote>
                   </decoDesc>
                </physDesc>
@@ -73,17 +73,28 @@
                   </summary>
                   <origin>
                      <!--Should contain information about origin of inscription including place and date.-->
-                     <date evidence="unspecified" notBefore="0001" notAfter="0200">c.
-                  first-second century CE</date>
+                     <date evidence="#archaeology" notBefore="0001" notAfter="0200">first-second
+                        century CE</date>
                      <placeName ref="europe.italy.rome">Italy, Rome, Porta Salaria</placeName>
                   </origin>
-                  <!--Add provenance element(s) to locations at later dates - same content as origin-->
+                  <provenance type="found" subtype="discovered">
+                     <p>Found <date notBefore="1896" notAfter="1902">1896–1902</date> in the Via Salaria necropolis, on the property of the Discalced Carmelites of Santa Teresa d'Avila.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="sold">
+                     <p>Sold by the <orgName role="seller">Carmelites</orgName> to <persName role="buyer">Riccardo Iannicelli</persName> in <date when="1911-12">December 1911</date>.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="purchased">
+                     <p>Purchased from Iannicelli by <persName role="buyer">R.C. Ballard Thruston</persName> (<date when="1911-12-06">6 December 1911</date>) and shipped to Louisville in 1912.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="given">
+                     <p>Given to the <orgName>J.B. Speed Art Museum</orgName> by R.C. Ballard Thruston and Mrs. S. Thruston Ballard in <date when="1929-07">July 1929</date>.</p>
+                  </provenance>
                </history>
             </msDesc>
             <listBibl>
                <bibl>
                   <ptr type="rest-of-bibl" target="#MAAR_GiganteHouston"/>
-                  <biblScope unit="pp">64</biblScope>
+                  <biblScope unit="page">64</biblScope>
                </bibl>
                <bibl>
                   <ref type="external" target="http://www.edr-edr.it/edr_programmi/res_complex_comune.php?do=book&amp;id_nr=EDR142256">EDR142256</ref>
@@ -105,6 +116,8 @@
          <change when="2016-01-14" who="Scott J. DiGiulio">Added missing control vocab, fixed lines/columns, added Gigante/Houston to bibl, added their letter dimensions</change>
          <change when="2020-10-20" who="Scott J. DiGiulio">Relocated letter dimensions to proper place</change>
          <change when="2021-02-23" who="Elli Mylonas">Change impressed.inscribed.carved to inscribed</change>
+         <change when="2026-12-02" who="Davide Pironi">provided transcription, translation and
+            commentary, and added metadata</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -118,13 +131,28 @@
    <text>
       <body>
          <div type="edition">
-         <!--The marked up transcription goes here, surrounded by <ab> </ab> elements-->
+            <ab>
+               <lb n="1"/>
+               <persName>
+                  <name type="praenomen" key="Titus">
+                     <expan><abbr>T</abbr><ex>itus</ex></expan>
+                  </name>
+                  <name type="gentilicium">Fu<gap reason="lost" extent="unknown" unit="character"/></name>
+               </persName>
+            </ab>
          </div>
          <div type="translation">
-            <p/>
+            <p>Titus Fu[---]</p>
          </div>
          <div type="commentary">
-            <p/>
+            <p>The other face carries KY.Lou.SAM.L.1929.17.731.r. According to Gigante and Houston
+               2008, 64, this is the later of the two texts: after the text on 731.r had been
+               inscribed, the stone was cut down, turned over and rotated 90°, and this short text
+               was then cut. Only the praenomen T(itus) and the first two letters of the gentilicium
+               survive. The date rests on the archaeological context: as the later of the two texts,
+               731v may belong to the end of this range or even later, considering that some of
+               these columbaria may have been in use into the third century (Gigante and Houston
+               2008, 28 n. 5).</p>
          </div>
          <div type="apparatus">
             <p/>
