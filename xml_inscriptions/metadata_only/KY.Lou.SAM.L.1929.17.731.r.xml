@@ -36,7 +36,7 @@
                   <objectDesc ana="#fragment">
                      <supportDesc ana="#stone.marble">
                         <support>
-                           <p>opisthographic marble fragment</p>
+                           <p>opisthographic marble slab</p>
                            <dimensions type="surface" unit="cm">
                               <height/>
                               <width/>
@@ -44,7 +44,7 @@
                            </dimensions>
                         </support>
                         <condition ana="#fragment.single">
-                           <p>right edge cut down for reuse; top and left edges broken</p>
+                           <p>top and left edges broken; right edge cut down for reuse</p>
                         </condition>
                      </supportDesc>
                      <layoutDesc>
@@ -75,7 +75,7 @@
                      <!--Should contain information about origin of inscription including place and date.-->
                      <date notBefore="0001" notAfter="0200" evidence="#archaeology">first-second
                         century CE</date>
-                     <placeName ref="europe.italy.rome">Italy, Rome, Porta Salaria</placeName>
+                     <placeName ref="https://pleiades.stoa.org/places/758962698">Italy, Rome, Porta Salaria</placeName>
                   </origin>
                   <provenance type="found" subtype="discovered">
                      <p>Found <date notBefore="1896" notAfter="1902">1896–1902</date> in the Via Salaria necropolis, on the property of the Discalced Carmelites of Santa Teresa d'Avila.</p>
@@ -145,13 +145,12 @@
             <p>[---] to the son [---] Sever[---] [---].</p>
          </div>
          <div type="commentary">
-            <p>The other face carries KY.Lou.SAM.L.1929.17.731.v. This is the earlier of the two
-               texts, as is suggested by Gigante and Houston 2008, 64: the stone was likely cut
-               down, turned over and rotated 90° for the short text on 731.v. The text is truncated
-               at top, left and right. L. 2 preserves the dative filio, likely indicating a
-               dedication to a son. L. 3 Sever[---] is likely a cognomen (cf. I. Kajanto, The Latin
-               Cognomina, Helsinki 1965). The date rests on the archaeological context of the
-               necropolis.</p>
+            <p>The other face carries KY.Lou.SAM.L.1929.17.731.v. According to Gigante and Houston
+               2008, 64, this is the earlier of the two texts: the stone was cut down, turned over
+               and rotated 90° for the short text on 731.v. The text is truncated at top, left and
+               right. L. 2 preserves the dative filio, likely indicating a dedication to a son. L. 3
+               Sever[---] is likely a cognomen (cf. I. Kajanto, The Latin Cognomina, Helsinki 1965).
+               The date rests on the archaeological context of the necropolis.</p>
          </div>
          <div type="apparatus">
             <p/>

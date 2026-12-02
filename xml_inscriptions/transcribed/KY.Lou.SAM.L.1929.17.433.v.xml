@@ -3,14 +3,14 @@
       <fileDesc>
          <titleStmt>
             <title>KY.Lou.SAM.L.1929.17.433.v</title>
-            <author>Author</author>
+            <author>Davide Pironi</author>
             <respStmt>
                <resp>Translation</resp>
-               <name>Translator</name>
+               <name>Davide Pironi</name>
             </respStmt>
             <respStmt>
                <resp>Commentary</resp>
-               <name>Commenter</name>
+               <name>Davide Pironi</name>
             </respStmt>
          </titleStmt>
          <publicationStmt>
@@ -29,33 +29,38 @@
                <msContents>
                   <textLang mainLang="lat"/>
                   <msItem class="#funerary.epitaph">
-                     <p>Fragmentary epitaph of [L?]ausus, slave of a slave</p>
+                     <p>fragment of an epitaph of [L?]ausus, slave of a slave</p>
                   </msItem>
                </msContents>
                <physDesc>
                   <objectDesc ana="#slab">
                      <supportDesc ana="#stone.marble">
                         <support>
-                           <p>Opisthographic marble slab</p>
+                           <p>opisthographic marble slab</p>
                            <dimensions type="surface" unit="cm">
-                              <height/>
-                              <width/>
-                              <depth/>
+                              <height>10.5</height>
+                              <width>16.6</width>
+                              <depth>1.4</depth>
                            </dimensions>
                         </support>
                         <condition ana="#fragment.single">
-                           <p>broken at top left; damage from later mortar on surface</p>
+                           <p>surface encrusted; top left corner broken; the right ends of the three lines cut off when the stone was cut down for reuse</p>
                         </condition>
                      </supportDesc>
                      <layoutDesc>
                         <layout columns="1" writtenLines="3">
                               <!--use a <locus> to narrow down part of inscription being discussed, i.e. campus-->
-                           <p/>
+                           <p>surviving lines truncated at right</p>
                         </layout>
                      </layoutDesc>
                   </objectDesc>
                   <handDesc hands="1">
-                     <handNote ana="#inscribed"/>
+                     <handNote ana="#inscribed">
+                        <dimensions type="letter" unit="cm">
+                           <height min="1.1" max="2.2">1.1-2.2</height>
+                        </dimensions>
+                        <p>letter heights 2.0–2.2 (line 1), 1.1–1.2 (line 2), 1.6 (line 3)</p>
+                     </handNote>
                   </handDesc>
                   <decoDesc>
                      <decoNote ana="blank">
@@ -69,17 +74,28 @@
                   </summary>
                   <origin>
                      <!--Should contain information about origin of inscription including place and date.-->
-                     <date evidence="unspecified" notBefore="0001" notAfter="0200">c.
-                  first-second century CE</date>
-                     <placeName ref="europe.italy.rome">Italy, Rome, Porta Salaria</placeName>
+                     <date notBefore="0001" notAfter="0200" evidence="#archaeology">first-second
+                        century CE</date>
+                     <placeName ref="https://pleiades.stoa.org/places/758962698">Italy, Rome, Porta Salaria</placeName>
                   </origin>
-                  <!--Add provenance element(s) to locations at later dates - same content as origin-->
+                  <provenance type="found" subtype="discovered">
+                     <p>Found <date notBefore="1896" notAfter="1902">1896–1902</date> in the Via Salaria necropolis, on the property of the Discalced Carmelites of Santa Teresa d'Avila.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="sold">
+                     <p>Sold by the <orgName role="seller">Carmelites</orgName> to <persName role="buyer">Riccardo Iannicelli</persName> in <date when="1911-12">December 1911</date>.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="purchased">
+                     <p>Purchased from Iannicelli by <persName role="buyer">R.C. Ballard Thruston</persName> (<date when="1911-12-06">6 December 1911</date>) and shipped to Louisville in 1912.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="given">
+                     <p>Given to the <orgName>J.B. Speed Art Museum</orgName> by R.C. Ballard Thruston and Mrs. S. Thruston Ballard in <date when="1929-07">July 1929</date>.</p>
+                  </provenance>
                </history>
             </msDesc>
             <listBibl>
                <bibl>
                   <ptr type="rest-of-bibl" target="#MAAR_GiganteHouston"/>
-                  <biblScope unit="pp">pp. 54-55, no. 25</biblScope>
+                  <biblScope unit="item">25</biblScope>
                </bibl>
                <bibl>
                   <ref type="external" target="http://www.edr-edr.it/edr_programmi/res_complex_comune.php?do=book&amp;id_nr=EDR141388">EDR141388</ref>
@@ -101,6 +117,8 @@
          <change when="2015-08-17" who="Scott J. DiGiulio">Updated bibl, EDR no.</change>
          <change when="2015-12-07" who="Scott J. DiGiulio">Added missing control vocab, fixed lines/columns</change>
          <change when="2021-02-23" who="Elli Mylonas">Change impressed.inscribed.carved to inscribed</change>
+         <change when="2026-12-02" who="Davide Pironi">provided transcription, translation and
+            commentary, and added metadata</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -114,13 +132,47 @@
    <text>
       <body>
          <div type="edition">
-         <!--The marked up transcription goes here, surrounded by <ab> </ab> elements-->
+            <ab>
+               <gap reason="lost" extent="unknown" unit="line" cert="low"/>
+               <lb n="1"/>
+               <persName>
+                  <name type="slaveName" key="Lausus" cert="low"><gap reason="lost" extent="unknown" unit="character"/><unclear>a</unclear>usus</name>
+               </persName>
+               <persName>
+                  <name type="slaveName" key="Optatus" cert="low">Opta<gap reason="lost" extent="unknown" unit="character"/></name>
+               </persName>
+               <lb n="2"/>
+               <persName>
+                  <name type="gentilicium" key="Iulius"><unclear>I</unclear><supplied reason="lost" cert="low">u</supplied>li</name>
+                  <name type="cognomen" key="Balbus">Balbi</name>
+               </persName>
+               vicar<supplied reason="lost" cert="low">ius</supplied>
+               <lb n="3"/>
+               <supplied reason="lost"><expan><abbr>h</abbr><ex>ic</ex></expan></supplied>
+               <expan><abbr>s</abbr><ex>itus</ex></expan>
+               <expan><abbr>e</abbr><ex>st</ex></expan>
+               <expan><abbr>v</abbr><ex>ixit</ex></expan>
+               <expan><abbr>a</abbr><ex>nnis</ex></expan>
+               <num value="14">XIV</num>
+               <supplied reason="lost" cert="low"><expan><abbr>m</abbr><ex>ensibus</ex></expan></supplied>.
+            </ab>
          </div>
          <div type="translation">
-            <p/>
+            <p>[L?]ausus, vicarius of Opta[tus?], (slave) of I[u]lius Balbus, lies here; he lived 14
+               years [… months?].</p>
          </div>
          <div type="commentary">
-            <p/>
+            <p>The other face carries KY.Lou.SAM.L.1929.17.433.r. According to Gigante and Houston
+               2008, 54-55, this is the earlier of the two texts: the missing corner at the top left
+               of this face corresponds to the bottom left of 433.r, which shows that the two texts
+               are upside down in relation to each other. When the stone was cut down for reuse, one
+               or more letters at the right end of each line were lost. Following Gigante and
+               Houston, the deceased is best understood as [L]ausus, a vicarius--slave of a
+               slave--whose owner Opta[tus?] was in turn a slave of a Iulius Balbus. Lausus is
+               attested at Rome (CIL, VI 26808) and Optatus is common as a slave name; Iulii Balbi
+               are known at Rome in the second century (PIR² I 198, 200). On vicarii in inscriptions
+               see F. Reduzzi Merola, "Servo parere" (1990), 136-145. The date rests on the
+               archaeological context of the necropolis.</p>
          </div>
          <div type="bibliography">
             <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="http://library.brown.edu/usep_data/resources/titles.xml">

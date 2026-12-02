@@ -3,14 +3,14 @@
       <fileDesc>
          <titleStmt>
             <title>KY.Lou.SAM.L.1929.17.729</title>
-            <author>Author</author>
+            <author>Davide Pironi</author>
             <respStmt>
                <resp>Translation</resp>
-               <name>Translator</name>
+               <name>Davide Pironi</name>
             </respStmt>
             <respStmt>
                <resp>Commentary</resp>
-               <name>Commenter</name>
+               <name>Davide Pironi</name>
             </respStmt>
          </titleStmt>
          <publicationStmt>
@@ -29,14 +29,14 @@
                <msContents>
                   <textLang mainLang="lat"/>
                   <msItem class="#funerary.epitaph">
-                     <p>Epitaph of M. Oli(us) M.l. Antaeus</p>
+                     <p>epitaph of M. Oli(us?) Antaeus</p>
                   </msItem>
                </msContents>
                <physDesc>
                   <objectDesc ana="#slab">
                      <supportDesc ana="#stone.marble">
                         <support>
-                           <p>Broken marble slab</p>
+                           <p>marble slab</p>
                            <dimensions type="surface" unit="cm">
                               <height>12.0</height>
                               <width>10.0</width>
@@ -44,7 +44,8 @@
                            </dimensions>
                         </support>
                         <condition ana="#fragment.single">
-                           <p>broken on top and right edges</p>
+                           <p>all or most of the top and right edge broken; nail hole at the break
+                              on the right, below the level of line 3</p>
                         </condition>
                      </supportDesc>
                      <layoutDesc>
@@ -63,7 +64,7 @@
                   </handDesc>
                   <decoDesc>
                      <decoNote ana="blank">
-                        <p/>
+                        <p>none</p>
                      </decoNote>
                   </decoDesc>
                </physDesc>
@@ -73,11 +74,23 @@
                   </summary>
                   <origin>
                      <!--Should contain information about origin of inscription including place and date.-->
-                     <date evidence="unspecified" notBefore="0001" notAfter="0200">c.
-                  first-second century CE</date>
-                     <placeName ref="europe.italy.rome">Italy, Rome, Porta Salaria</placeName>
+                     <date evidence="unspecified" notBefore="0001" notAfter="0200">first-second
+                        century CE</date>
+                     <placeName ref="https://pleiades.stoa.org/places/758962698">Italy, Rome, Porta
+                        Salaria</placeName>
                   </origin>
-                  <!--Add provenance element(s) to locations at later dates - same content as origin-->
+                  <provenance type="found" subtype="discovered">
+                     <p>Found <date notBefore="1896" notAfter="1902">1896–1902</date> in the Via Salaria necropolis, on the property of the Discalced Carmelites of Santa Teresa d'Avila.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="sold">
+                     <p>Sold by the <orgName role="seller">Carmelites</orgName> to <persName role="buyer">Riccardo Iannicelli</persName> in <date when="1911-12">December 1911</date>.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="purchased">
+                     <p>Purchased from Iannicelli by <persName role="buyer">R.C. Ballard Thruston</persName> (<date when="1911-12-06">6 December 1911</date>) and shipped to Louisville in 1912.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="given">
+                     <p>Given to the <orgName>J.B. Speed Art Museum</orgName> by R.C. Ballard Thruston and Mrs. S. Thruston Ballard in <date when="1929-07">July 1929</date>.</p>
+                  </provenance>
                </history>
             </msDesc>
             <listBibl>
@@ -105,6 +118,7 @@
          <change when="2016-01-14" who="Scott J. DiGiulio">Added missing control vocab, fixed lines/columns, added Gigante/Houston to bibl, added their dimensions</change>
          <change when="2020-10-20" who="Scott J. DiGiulio">Relocated letter dimensions to proper place</change>
          <change when="2021-02-23" who="Elli Mylonas">Change impressed.inscribed.carved to inscribed</change>
+         <change when="2026-12-02" who="Davide Pironi">provided transcription, translation and commentary, and added metadata</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -118,16 +132,40 @@
    <text>
       <body>
          <div type="edition">
-         <!--The marked up transcription goes here, surrounded by <ab> </ab> elements-->
+            <ab>
+               <lb n="1"/>
+               <persName>
+                  <name type="praenomen" key="Marcus">
+                     <expan><abbr>M</abbr><ex>arcus</ex></expan>
+                  </name>
+                  <name type="gentilicium" key="Olius">
+                     <expan><abbr>Oli</abbr><ex cert="low">us</ex></expan>
+                  </name>
+                  <lb n="2"/>
+                  <persName>
+                     <name type="praenomen" key="Marcus">
+                        <expan><abbr>M</abbr><ex>arci</ex></expan>
+                     </name>
+                  </persName>
+                  <expan><abbr>l</abbr><ex>ibertus</ex></expan>
+                  <lb n="3"/>
+                  <name type="cognomen" key="Antaeus">Antaeus</name>
+               </persName>.
+            </ab>
          </div>
          <div type="translation">
-            <p/>
+            <p>Marcus Oli(us?) Antaeus, freedman of Marcus.</p>
          </div>
          <div type="commentary">
-            <p/>
-         </div>
-         <div type="apparatus">
-            <p/>
+            <p>According to Gigante and Houston 2008, 48, the nail hole at the bottom--likely at the
+               horizontal center of the stone--suggests a second nail above it and inscriptions on
+               either side of the vertical axis. The gentilicium Oli may therefore be the plural of
+               Olius, referring both to this freedman and to another M. Oli(us), whose name would
+               have stood on the lost right-hand part of the stone. Otherwise it is an abbreviation
+               of Olius or Olienus. Some letters (M in line 1, the initial A and the S of Antaeus)
+               are nearly erased, but this may be accidental, since chisel marks also appear over
+               uninscribed areas. The date rests on the archaeological context of the
+               necropolis.</p>
          </div>
          <div type="bibliography">
             <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="http://library.brown.edu/usep_data/resources/titles.xml">

@@ -3,14 +3,14 @@
       <fileDesc>
          <titleStmt>
             <title>KY.Lou.SAM.L.1929.17.433.r</title>
-            <author>Author</author>
+            <author>Davide Pironi</author>
             <respStmt>
                <resp>Translation</resp>
-               <name>Translator</name>
+               <name>Davide Pironi</name>
             </respStmt>
             <respStmt>
                <resp>Commentary</resp>
-               <name>Commenter</name>
+               <name>Davide Pironi</name>
             </respStmt>
          </titleStmt>
          <publicationStmt>
@@ -29,22 +29,22 @@
                <msContents>
                   <textLang mainLang="lat"/>
                   <msItem class="#funerary.epitaph">
-                     <p>Epitaph of L. Cardenius L. l. Donatus</p>
+                     <p>epitaph of L. Cardenius Donatus</p>
                   </msItem>
                </msContents>
                <physDesc>
                   <objectDesc ana="#slab">
                      <supportDesc ana="#stone.marble">
                         <support>
-                           <p>Opisthographic marble slab</p>
+                           <p>opisthographic marble slab</p>
                            <dimensions type="surface" unit="cm">
-                              <height/>
-                              <width/>
-                              <depth/>
+                              <height>10.5</height>
+                              <width>16.6</width>
+                              <depth>1.4</depth>
                            </dimensions>
                         </support>
                         <condition ana="#complete.broken">
-                           <p>text complete; bottom left corner broken off diagonally</p>
+                           <p>bottom left corner broken; all four edges smoothed for about half their depth from this face, when the stone was cut down for reuse</p>
                         </condition>
                      </supportDesc>
                      <layoutDesc>
@@ -69,17 +69,32 @@
                   </summary>
                   <origin>
                      <!--Should contain information about origin of inscription including place and date.-->
-                     <date evidence="unspecified" notBefore="0001" notAfter="0200">c.
-                  first-second century CE</date>
-                     <placeName ref="europe.italy.rome">Italy, Rome, Porta Salaria</placeName>
+                     <date notBefore="0001" notAfter="0200" evidence="#archaeology">first-second
+                        century CE</date>
+                     <placeName ref="https://pleiades.stoa.org/places/758962698">Italy, Rome, Porta Salaria</placeName>
                   </origin>
-                  <!--Add provenance element(s) to locations at later dates - same content as origin-->
+                  <provenance type="found" subtype="discovered">
+                     <p>Found <date notBefore="1896" notAfter="1902">1896–1902</date> in the Via Salaria necropolis, on the property of the Discalced Carmelites of Santa Teresa d'Avila.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="sold">
+                     <p>Sold by the <orgName role="seller">Carmelites</orgName> to <persName role="buyer">Riccardo Iannicelli</persName> in <date when="1911-12">December 1911</date>.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="purchased">
+                     <p>Purchased from Iannicelli by <persName role="buyer">R.C. Ballard Thruston</persName> (<date when="1911-12-06">6 December 1911</date>) and shipped to Louisville in 1912.</p>
+                  </provenance>
+                  <provenance type="transferred" subtype="given">
+                     <p>Given to the <orgName>J.B. Speed Art Museum</orgName> by R.C. Ballard Thruston and Mrs. S. Thruston Ballard in <date when="1929-07">July 1929</date>.</p>
+                  </provenance>
                </history>
             </msDesc>
             <listBibl>
                <bibl>
                   <ptr type="rest-of-bibl" target="#CIL_VI"/>
                   <biblScope unit="item">33528</biblScope>
+               </bibl>
+               <bibl>
+                  <ptr type="rest-of-bibl" target="#MAAR_GiganteHouston"/>
+                  <biblScope unit="item">54</biblScope>
                </bibl>
                <bibl>
                   <ref type="external" target="http://www.edr-edr.it/edr_programmi/res_complex_comune.php?do=book&amp;id_nr=EDR141387">EDR141387</ref>
@@ -102,6 +117,7 @@
          <change when="2015-12-07" who="Scott J. DiGiulio">Added missing control vocab, fixed lines/columns</change>
          <change when="2020-03-05" who="Gaia Gianni">Added transcription</change>
          <change when="2021-02-23" who="Elli Mylonas">Change impressed.inscribed.carved to inscribed</change>
+         <change when="2026-12-02" who="Davide Pironi">provided translation and commentary, and added metadata</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -134,10 +150,14 @@
          </ab>
          </div>
          <div type="translation">
-            <p/>
+            <p>Lucius Cardenius Donatus, freedman of Lucius.</p>
          </div>
          <div type="commentary">
-            <p/>
+            <p>The other face carries KY.Lou.SAM.L.1929.17.433.v. According to Gigante and Houston
+               2008, 54, this is the later of the two texts: it is complete and the edges of the
+               stone were smoothed when it was cut down, whereas the text on 433.v is incomplete;
+               the stone was therefore likely recut and reused for this epitaph. The date rests on
+               the archaeological context of the necropolis; it was inscribed later than 433.v.</p>
          </div>
          <div type="bibliography">
             <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="http://library.brown.edu/usep_data/resources/titles.xml">
