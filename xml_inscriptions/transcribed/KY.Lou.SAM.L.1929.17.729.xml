@@ -74,7 +74,7 @@
                   </summary>
                   <origin>
                      <!--Should contain information about origin of inscription including place and date.-->
-                     <date evidence="unspecified" notBefore="0001" notAfter="0200">first-second
+                     <date evidence="#archaeology" notBefore="0001" notAfter="0200">first-second
                         century CE</date>
                      <placeName ref="https://pleiades.stoa.org/places/758962698">Italy, Rome, Porta
                         Salaria</placeName>
