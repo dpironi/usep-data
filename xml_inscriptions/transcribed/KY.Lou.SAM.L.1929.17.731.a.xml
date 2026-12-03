@@ -132,6 +132,7 @@
       <body>
          <div type="edition">
             <ab>
+               <gap reason="lost" extent="unknown" unit="line" cert="low"/>
                <lb n="1"/><gap reason="lost" extent="unknown" unit="character"/>AN<unclear>I</unclear><gap reason="lost" extent="unknown" unit="character"/>
                <lb n="2"/><gap reason="lost" extent="unknown" unit="character"/>filio<gap reason="lost" extent="unknown" unit="character" cert="low"/>
                <lb n="3"/><gap reason="lost" extent="unknown" unit="character"/>
