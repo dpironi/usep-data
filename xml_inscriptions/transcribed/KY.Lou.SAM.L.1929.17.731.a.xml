@@ -2,7 +2,7 @@
    <teiHeader><!-- testing1 -->
       <fileDesc>
          <titleStmt>
-            <title>KY.Lou.SAM.L.1929.17.731.r</title>
+            <title>KY.Lou.SAM.L.1929.17.731.a</title>
             <author>Davide Pironi</author>
             <respStmt>
                <resp>Translation</resp>
@@ -15,7 +15,7 @@
          </titleStmt>
          <publicationStmt>
             <authority>Brown University</authority>
-            <idno type="USEpigraphy" xml:id="KY.Lou.SAM.L.1929.17.731.r">KY.Lou.SAM.L.1929.17.731.r</idno>
+            <idno type="USEpigraphy" xml:id="KY.Lou.SAM.L.1929.17.731.a">KY.Lou.SAM.L.1929.17.731.a</idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc>
@@ -24,7 +24,7 @@
                   <settlement>Lou</settlement>
                   <institution>SAM</institution>
                   <repository/>
-                  <idno>1929.17.731.r</idno>
+                  <idno>1929.17.731.a</idno>
                <altIdentifier type="TM_number"><idno>637825</idno></altIdentifier></msIdentifier>
                <msContents>
                   <textLang mainLang="lat"/>
@@ -145,7 +145,7 @@
             <p>[---] to the son [---] Sever[---] [---].</p>
          </div>
          <div type="commentary">
-            <p>The other face carries KY.Lou.SAM.L.1929.17.731.v. According to Gigante and Houston
+            <p>The other face carries KY.Lou.SAM.L.1929.17.731.b. According to Gigante and Houston
                2008, 64, this is the earlier of the two texts: the stone was cut down, turned over
                and rotated 90° for the short text on 731.v. The text is truncated at top, left and
                right. L. 2 preserves the dative filio, likely indicating a dedication to a son. L. 3

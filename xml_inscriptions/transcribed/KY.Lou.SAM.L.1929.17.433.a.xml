@@ -2,7 +2,7 @@
    <teiHeader><!-- testing1 -->
       <fileDesc>
          <titleStmt>
-            <title>KY.Lou.SAM.L.1929.17.433.r</title>
+            <title>KY.Lou.SAM.L.1929.17.433.a</title>
             <author>Davide Pironi</author>
             <respStmt>
                <resp>Translation</resp>
@@ -15,7 +15,8 @@
          </titleStmt>
          <publicationStmt>
             <authority>Brown University</authority>
-            <idno type="USEpigraphy" xml:id="KY.Lou.SAM.L.1929.17.433.r">KY.Lou.SAM.L.1929.17.433.r</idno>
+            <idno type="USEpigraphy" xml:id="KY.Lou.SAM.L.1929.17.433.a"
+               >KY.Lou.SAM.L.1929.17.433.a</idno>
          </publicationStmt>
          <sourceDesc>
             <msDesc>
@@ -24,12 +25,12 @@
                   <settlement>Lou</settlement>
                   <institution>SAM</institution>
                   <repository/>
-                  <idno>1929.17.433.r</idno>
+                  <idno>1929.17.433.a</idno>
                <altIdentifier type="TM_number"><idno>594547</idno></altIdentifier></msIdentifier>
                <msContents>
                   <textLang mainLang="lat"/>
                   <msItem class="#funerary.epitaph">
-                     <p>epitaph of L. Cardenius Donatus</p>
+                     <p>fragment of an epitaph of [L?]ausus, slave of a slave</p>
                   </msItem>
                </msContents>
                <physDesc>
@@ -43,19 +44,24 @@
                               <depth>1.4</depth>
                            </dimensions>
                         </support>
-                        <condition ana="#complete.broken">
-                           <p>bottom left corner broken; all four edges smoothed for about half their depth from this face, when the stone was cut down for reuse</p>
+                        <condition ana="#fragment.single">
+                           <p>surface encrusted; top left corner broken; the right ends of the three lines cut off when the stone was cut down for reuse</p>
                         </condition>
                      </supportDesc>
                      <layoutDesc>
-                        <layout columns="1" writtenLines="2">
+                        <layout columns="1" writtenLines="3">
                               <!--use a <locus> to narrow down part of inscription being discussed, i.e. campus-->
-                           <p/>
+                           <p>surviving lines truncated at right</p>
                         </layout>
                      </layoutDesc>
                   </objectDesc>
                   <handDesc hands="1">
-                     <handNote ana="#inscribed"/>
+                     <handNote ana="#inscribed">
+                        <dimensions type="letter" unit="cm">
+                           <height min="1.1" max="2.2">1.1-2.2</height>
+                        </dimensions>
+                        <p>letter heights 2.0-2.2 (line 1), 1.1–1.2 (line 2), 1.6 (line 3)</p>
+                     </handNote>
                   </handDesc>
                   <decoDesc>
                      <decoNote ana="blank">
@@ -89,15 +95,11 @@
             </msDesc>
             <listBibl>
                <bibl>
-                  <ptr type="rest-of-bibl" target="#CIL_VI"/>
-                  <biblScope unit="item">33528</biblScope>
-               </bibl>
-               <bibl>
                   <ptr type="rest-of-bibl" target="#MAAR_GiganteHouston"/>
-                  <biblScope unit="item">54</biblScope>
+                  <biblScope unit="item">25</biblScope>
                </bibl>
                <bibl>
-                  <ref type="external" target="http://www.edr-edr.it/edr_programmi/res_complex_comune.php?do=book&amp;id_nr=EDR141387">EDR141387</ref>
+                  <ref type="external" target="http://www.edr-edr.it/edr_programmi/res_complex_comune.php?do=book&amp;id_nr=EDR141388">EDR141388</ref>
                </bibl>
             </listBibl>
          </sourceDesc>
@@ -113,11 +115,11 @@
       <revisionDesc>
          <change when="2010-09-29" who="Center for Digital Scholarship">Converted to September 2009 EpiDoc</change>
          <change when="2011-05-17" who="Elli Mylonas">Older inscriptions with info updated to 2009 template</change>
-         <change when="2015-08-17" who="Scott J. DiGiulio">Updated EDR no.</change>
+         <change when="2015-08-17" who="Scott J. DiGiulio">Updated bibl, EDR no.</change>
          <change when="2015-12-07" who="Scott J. DiGiulio">Added missing control vocab, fixed lines/columns</change>
-         <change when="2020-03-05" who="Gaia Gianni">Added transcription</change>
          <change when="2021-02-23" who="Elli Mylonas">Change impressed.inscribed.carved to inscribed</change>
-         <change when="2026-12-02" who="Davide Pironi">provided translation and commentary, and added metadata</change>
+         <change when="2026-12-02" who="Davide Pironi">provided transcription, translation and
+            commentary, and added metadata</change>
       </revisionDesc>
    </teiHeader>
    <facsimile>
@@ -125,39 +127,53 @@
          <!--Caption in desc element-->
          <desc/>
          <!--URL will actually only have the file name, which is the machine readable USEP number followed by ".jpg".-->
-         <graphic url="KY.Lou.SAM.L.1929.17.433.r.jpg"/>
+         <graphic url="KY.Lou.SAM.L.1929.17.433.v.jpg"/>
       </surface>
    </facsimile>
    <text>
       <body>
          <div type="edition">
             <ab>
+               <gap reason="lost" extent="unknown" unit="line" cert="low"/>
                <lb n="1"/>
                <persName>
-                  <name type="praenomen" key="Lucius">
-                     <expan><abbr>L</abbr><ex>ucius</ex></expan>
-                  </name>
-                  <name type="gentilicium" key="Cardenius">Cardenius</name>
-                  <lb n="2"/>
-                  <persName>
-                     <name type="praenomen" key="Lucius">
-                        <expan><abbr>L</abbr><ex>uci</ex></expan>
-                     </name>
-                  </persName>
-                  <expan><abbr>l</abbr><ex>ibertus</ex></expan>
-                  <name type="cognomen" key="Donatus">Donatus</name>
-               </persName>.            
-         </ab>
+                  <name type="slaveName" key="Lausus" cert="low"><gap reason="lost" extent="unknown" unit="character"/><unclear>a</unclear>usus</name>
+               </persName>
+               <persName>
+                  <name type="slaveName" key="Optatus" cert="low">Opta<gap reason="lost" extent="unknown" unit="character"/></name>
+               </persName>
+               <lb n="2"/>
+               <persName>
+                  <name type="gentilicium" key="Iulius"><unclear>I</unclear><supplied reason="lost" cert="low">u</supplied>li</name>
+                  <name type="cognomen" key="Balbus">Balbi</name>
+               </persName>
+               vicar<supplied reason="lost" cert="low">ius</supplied>
+               <lb n="3"/>
+               <supplied reason="lost"><expan><abbr>h</abbr><ex>ic</ex></expan></supplied>
+               <expan><abbr>s</abbr><ex>itus</ex></expan>
+               <expan><abbr>e</abbr><ex>st</ex></expan>
+               <expan><abbr>v</abbr><ex>ixit</ex></expan>
+               <expan><abbr>a</abbr><ex>nnis</ex></expan>
+               <num value="14">XIV</num>
+               <supplied reason="lost" cert="low"><expan><abbr>m</abbr><ex>ensibus</ex></expan></supplied>.
+            </ab>
          </div>
          <div type="translation">
-            <p>Lucius Cardenius Donatus, freedman of Lucius.</p>
+            <p>[L?]ausus, vicarius of Opta[tus?], (slave) of I[u]lius Balbus, lies here; he lived 14
+               years [… months?].</p>
          </div>
          <div type="commentary">
-            <p>The other face carries KY.Lou.SAM.L.1929.17.433.v. According to Gigante and Houston
-               2008, 54, this is the later of the two texts: it is complete and the edges of the
-               stone were smoothed when it was cut down, whereas the text on 433.v is incomplete;
-               the stone was therefore likely recut and reused for this epitaph. The date rests on
-               the archaeological context of the necropolis; it was inscribed later than 433.v.</p>
+            <p>The other face carries KY.Lou.SAM.L.1929.17.433.b. According to Gigante and Houston
+               2008, 54-55, this is the earlier of the two texts: the missing corner at the top left
+               of this face corresponds to the bottom left of 433.r, which shows that the two texts
+               are upside down in relation to each other. When the stone was cut down for reuse, one
+               or more letters at the right end of each line were lost. Following Gigante and
+               Houston, the deceased is best understood as [L]ausus, a vicarius--slave of a
+               slave--whose owner Opta[tus?] was in turn a slave of a Iulius Balbus. Lausus is
+               attested at Rome (CIL, VI 26808) and Optatus is common as a slave name; Iulii Balbi
+               are known at Rome in the second century (PIR² I 198, 200). On vicarii in inscriptions
+               see F. Reduzzi Merola, "Servo parere" (1990), 136-145. The date rests on the
+               archaeological context of the necropolis.</p>
          </div>
          <div type="bibliography">
             <xi:include xmlns:xi="http://www.w3.org/2001/XInclude" href="http://library.brown.edu/usep_data/resources/titles.xml">
