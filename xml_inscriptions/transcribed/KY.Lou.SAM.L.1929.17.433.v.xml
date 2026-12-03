@@ -59,7 +59,7 @@
                         <dimensions type="letter" unit="cm">
                            <height min="1.1" max="2.2">1.1-2.2</height>
                         </dimensions>
-                        <p>letter heights 2.0–2.2 (line 1), 1.1–1.2 (line 2), 1.6 (line 3)</p>
+                        <p>letter heights 2.0-2.2 (line 1), 1.1–1.2 (line 2), 1.6 (line 3)</p>
                      </handNote>
                   </handDesc>
                   <decoDesc>
