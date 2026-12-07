@@ -83,13 +83,17 @@
                      <p>Found <date notBefore="1896" notAfter="1902">1896–1902</date> in the Via Salaria necropolis, on the property of the Discalced Carmelites of Santa Teresa d'Avila.</p>
                   </provenance>
                   <provenance type="transferred" subtype="sold">
-                     <p>Sold by the <orgName role="seller">Carmelites</orgName> to <persName role="buyer">Riccardo Iannicelli</persName> in <date when="1911-12">December 1911</date>.</p>
+                     <p>Sold by the <orgName role="seller">Carmelites</orgName> to <persName role="buyer">Riccardo Iannicelli</persName> on <date when="1911-12-02">December 2, 1911</date>.</p>
                   </provenance>
-                  <provenance type="transferred" subtype="purchased">
-                     <p>Purchased from Iannicelli by <persName role="buyer">R.C. Ballard Thruston</persName> (<date when="1911-12-06">6 December 1911</date>) and shipped to Louisville in 1912.</p>
+                  <provenance type="transferred" subtype="moved">
+                     <p>Purchased from Iannicelli by <persName role="buyer">R.C. Ballard Thruston</persName> (<date when="1911-12-06">December 6, 1911</date>) and shipped to Louisville in 1912.</p>
                   </provenance>
-                  <provenance type="transferred" subtype="given">
-                     <p>Given to the <orgName>J.B. Speed Art Museum</orgName> by R.C. Ballard Thruston and Mrs. S. Thruston Ballard in <date when="1929-07">July 1929</date>.</p>
+                  <provenance type="transferred" subtype="donated">
+                     <p>Donated to the <orgName>J.B. Speed Art Museum</orgName> by R.C. Ballard Thruston and Mrs. S. Thruston Ballard in <date when="1929-07">July 1929</date>.</p>
+                  </provenance>
+                  <provenance type="observed">
+                     <p>Kept in the warehouses of <orgName>Ballard and Ballard</orgName> in Louisville,
+                        <date from="1912" to="1929">1912–1929</date>.</p>
                   </provenance>
                </history>
             </msDesc>
