@@ -86,7 +86,7 @@
                      <p>Sold by the <orgName role="seller">Carmelites</orgName> to <persName role="buyer">Riccardo Iannicelli</persName> on <date when="1911-12-02">December 2, 1911</date>.</p>
                   </provenance>
                   <provenance type="transferred" subtype="moved">
-                     <p>Purchased from Iannicelli by <persName role="buyer">R.C. Ballard Thruston</persName> (<date when="1911-12-06">December 6, 1911</date>) and shipped to Louisville in 1912.</p>
+                     <p>Purchased from Iannicelli by <persName role="buyer">R.C. Ballard Thruston</persName> (<date when="1911-12-06">December 6, 1911</date>) and shipped to Louisville in <date when="1912-02">February 1912</date>.</p>
                   </provenance>
                   <provenance type="transferred" subtype="donated">
                      <p>Donated to the <orgName>J.B. Speed Art Museum</orgName> by R.C. Ballard Thruston and Mrs. S. Thruston Ballard in <date when="1929-07">July 1929</date>.</p>
